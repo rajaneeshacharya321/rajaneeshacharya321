@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Rajaneesh Acharya. Web, app and software developer and researcher, building from Nepal.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Rajaneesh Acharya. Web, app and software developer and researcher, building from Nepal.">
   <style>
     text { font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; }
     .sun { animation: rise 2.8s cubic-bezier(.2,.7,.3,1) backwards; }
     @keyframes rise { from { transform: translateY(150px); } }
     @media (prefers-reduced-motion: reduce) { .sun { animation: none; } }
   </style>
-  <clipPath id="frame"><rect width="1200" height="320" rx="16"/></clipPath>
+  <clipPath id="frame"><rect width="1200" height="270" rx="16"/></clipPath>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="320" fill="#1b2a4a"/>
+    <rect width="1200" height="270" fill="#1b2a4a"/>
     <g transform="translate(0 40)">
       <circle class="sun" cx="1022" cy="92" r="46" fill="#d7263d"/>
       <path fill="#34548a" d="M0 230L110 185L170 205L300 168L380 200L520 172L600 195L720 135L800 170L900 95L975 165L1040 130L1200 205V280H0Z"/>
