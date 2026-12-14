@@ -22,9 +22,10 @@ Hi, I’m Rajaneesh. Here is what I’ve been building.
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#">
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/rajaneeshacharya321/ku-physics-practical-helper">KU Physics Practical Helper</a></h3>
-      <p>Enter your PHYS 101 readings and see every calculation step and the percentage error.</p>
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML">
+      <h3><a href="https://github.com/rajaneeshacharya321/manga-dl-app">Manga DL</a></h3>
+      <p>Search, read and download manga from many sites, on PC and Android. <a href="https://github.com/rajaneeshacharya321/manga-dl-apk/releases">Android APK downloads</a>.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
     </td>
   </tr>
   <tr>
@@ -42,10 +43,9 @@ Hi, I’m Rajaneesh. Here is what I’ve been building.
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/rajaneeshacharya321/manga-dl-app">Manga DL</a></h3>
-      <p>Search, read and download manga from many sites, on PC and Android. <a href="https://github.com/rajaneeshacharya321/manga-dl-apk/releases">Android APK downloads</a>.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
+      <h3><a href="https://github.com/rajaneeshacharya321/ku-physics-practical-helper">KU Physics Practical Helper</a></h3>
+      <p>Enter your PHYS 101 readings and see every calculation step and the percentage error.</p>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML">
     </td>
   </tr>
 </table>
