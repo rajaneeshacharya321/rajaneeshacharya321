@@ -40,8 +40,14 @@ Hi, I’m Rajaneesh. Here is what I’ve been building.
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML">
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/rajaneeshacharya321/manga-dl-app">Manga DL</a></h3>
+      <p>Search, read and download manga from many sites, on PC and Android. <a href="https://github.com/rajaneeshacharya321/manga-dl-apk/releases">Android APK downloads</a>.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
+    </td>
+  </tr>
 </table>
-
-Also: [Manga DL](https://github.com/rajaneeshacharya321/manga-dl-app), a manga downloader and reader for PC and Android.
 
 Found a bug or have an idea? Open an issue on that project’s repository.
