@@ -1,17 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Rajaneesh Acharya. I build apps and tools in Nepal.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Rajaneesh Acharya. Web, app and software developer and researcher, building from Nepal.">
   <style>
     text { font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; }
     .sun { animation: rise 2.8s cubic-bezier(.2,.7,.3,1) backwards; }
     @keyframes rise { from { transform: translateY(150px); } }
+    @media (prefers-reduced-motion: reduce) { .sun { animation: none; } }
   </style>
-  <clipPath id="frame"><rect width="1200" height="280" rx="16"/></clipPath>
+  <clipPath id="frame"><rect width="1200" height="320" rx="16"/></clipPath>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="280" fill="#1b2a4a"/>
-    <circle class="sun" cx="1022" cy="92" r="46" fill="#d7263d"/>
-    <path fill="#34548a" d="M0 230L110 185L170 205L300 168L380 200L520 172L600 195L720 135L800 170L900 95L975 165L1040 130L1200 205V280H0Z"/>
-    <path fill="#f4f7fb" d="M900 95L878 111.5L890 109L899 118L910 108L924 117.4ZM720 135L696 147L709 145L718 153L729 144L744 145.5Z"/>
-    <path fill="#101b33" d="M0 250L150 222L260 245L420 215L560 248L700 218L820 246L980 205L1090 240L1200 222V280H0Z"/>
+    <rect width="1200" height="320" fill="#1b2a4a"/>
+    <g transform="translate(0 40)">
+      <circle class="sun" cx="1022" cy="92" r="46" fill="#d7263d"/>
+      <path fill="#34548a" d="M0 230L110 185L170 205L300 168L380 200L520 172L600 195L720 135L800 170L900 95L975 165L1040 130L1200 205V280H0Z"/>
+      <path fill="#f4f7fb" d="M900 95L878 111.5L890 109L899 118L910 108L924 117.4ZM720 135L696 147L709 145L718 153L729 144L744 145.5Z"/>
+      <path fill="#101b33" d="M0 250L150 222L260 245L420 215L560 248L700 218L820 246L980 205L1090 240L1200 222V280H0Z"/>
+    </g>
   </g>
-  <text x="56" y="96" font-size="66" font-weight="700" fill="#f4f7fb">Rajaneesh Acharya</text>
-  <text x="58" y="148" font-size="30" fill="#b8c7e0">I build apps and tools in Nepal</text>
+  <text x="56" y="100" font-size="66" font-weight="700" fill="#f4f7fb">Rajaneesh Acharya</text>
+  <text x="58" y="150" font-size="30" fill="#e3ebf7">Web, app and software developer</text>
+  <text x="58" y="190" font-size="22" fill="#b8c7e0">Researcher. Building from Nepal.</text>
 </svg>

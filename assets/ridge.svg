@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" aria-hidden="true">
+  <path d="M0 34L80 22L140 30L250 10L330 26L450 14L520 28L640 8L720 24L830 12L900 28L1010 16L1100 30L1200 20V40H0Z" fill="#34548a" fill-opacity="0.14"/>
+  <path d="M0 34L80 22L140 30L250 10L330 26L450 14L520 28L640 8L720 24L830 12L900 28L1010 16L1100 30L1200 20" fill="none" stroke="#34548a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="702" cy="11" r="5" fill="#d7263d"/>
+</svg>
